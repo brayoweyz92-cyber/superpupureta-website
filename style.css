@@ -1,0 +1,26 @@
+body{
+    padding: 1pt;
+    background-color: yellowgreen;
+    color:rgb(0, 0, 0);
+}
+form{
+    padding: 1pt;
+}
+.log{
+    padding: 1pt solid;
+    margin: 1pt;
+    border: 2pt;
+    border-top: 2px;
+    width: 500px;
+    height: 200px;
+}
+fieldset{
+    background-color:rgb(75, 3, 3);
+    padding: auto;
+    margin: 10pt;
+    width: 200pt;
+    height: 200pt;
+}
+form{
+    color: white;
+}
